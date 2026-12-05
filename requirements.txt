@@ -9,3 +9,4 @@ ipykernel
 tqdm
 jupyter
 kaggle
+keras
